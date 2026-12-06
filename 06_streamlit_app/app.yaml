@@ -1,0 +1,14 @@
+command:
+  - streamlit
+  - run
+  - app.py
+
+env:
+  - name: VECTOR_SEARCH_INDEX
+    valueFrom: vector-search-index
+
+  - name: LLM_ENDPOINT
+    valueFrom: llm-endpoint
+
+  - name: SQL_WAREHOUSE_ID
+    valueFrom: sql-warehouse

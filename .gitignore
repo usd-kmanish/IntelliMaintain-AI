@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter / Databricks
+.ipynb_checkpoints/
+.databricks/
+*.log
+
+# Secrets and credentials — never commit
+.env
+*.env
+*secret*
+*token*
+*credential*
+dapi*
+
+# Large artifacts — model binaries and data stay in Unity Catalog Volumes
+*.pt
+*.pth
+*.joblib
+*.bin
+*.onnx
+*.delta
+*.parquet
+*.csv.gz
+
+# OS
+.DS_Store
+Thumbs.db
